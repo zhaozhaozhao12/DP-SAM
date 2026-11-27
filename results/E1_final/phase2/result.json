@@ -1,0 +1,45 @@
+{
+  "model": "dpsam",
+  "variant": null,
+  "amp": true,
+  "dataset": "NEU-Seg",
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 8,
+  "image_size": 256,
+  "lr": 0.0005,
+  "ckpt": "outputs/phase2_tversky/best.pth",
+  "params_M": 92.455,
+  "trainable_M": 5.783,
+  "trainable_pct": 6.254,
+  "test": {
+    "mIoU": 79.157,
+    "mPA": 90.5635,
+    "Dice": 87.7598,
+    "BIoU": 12.1254,
+    "HD95": 40.4135,
+    "per_class_IoU": [
+      96.3073,
+      60.1841,
+      83.6003,
+      76.5362
+    ]
+  },
+  "test_seconds": 35.9,
+  "test_n": 840,
+  "test_tta": {
+    "mIoU": 78.9919,
+    "mPA": 87.4834,
+    "Dice": 87.6857,
+    "BIoU": 10.013,
+    "HD95": 33.5354,
+    "per_class_IoU": [
+      96.4201,
+      61.0687,
+      83.0119,
+      75.467
+    ]
+  },
+  "test_tta_seconds": 80.5,
+  "test_tta_n": 840
+}

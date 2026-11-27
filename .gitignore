@@ -1,0 +1,47 @@
+# ---- 数据集（2.4 GB，公开数据请自行下载，不要入库）----
+data/
+data_samamba/
+
+# ---- 稿件管理工作流（本地使用，含本机路径，不随开源发布）----
+tools/paper/check_citations.py
+tools/paper/renumber_refs.py
+tools/paper/verify_all_refs.py
+tools/paper/make_ref_checklist.py
+tools/paper/fetch_refs_doi.py
+tools/paper/check_refs_doi.py
+tools/paper/check_arxiv_ids.py
+tools/paper/export_mva_assets.py
+tools/paper/export_paa_assets.py
+tools/paper/export_cover_letter.py
+tools/paper/make_cover_letter.py
+
+# ---- 预训练权重（358 MB，SAM ViT-B 由原作者以 Apache-2.0 分发）----
+weights/
+*.pth
+*.pt
+*.ckpt
+
+# ---- 训练产物与日志（19 GB）----
+outputs/
+runs/
+*.log
+*.npz
+
+# ---- 论文排版中间产物 ----
+outputs/paper/formulas/
+outputs/paper/figures_v2/
+!outputs/paper/**/result.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

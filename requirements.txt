@@ -1,0 +1,12 @@
+# DP-SAM 运行环境（已验证：Python 3.10 / PyTorch 2.5.1 / CUDA 12.1 / RTX 4070 8 GB）
+torch>=2.0
+torchvision>=0.15        # 对比基线 DeepLabV3 / FCN / LR-ASPP 的骨干与分割头
+numpy>=1.24
+
+# 以下为可选依赖，缺失时代码会自动降级，不影响主流程
+opencv-python>=4.5       # 图像读写（缺失时回退 PIL）
+scipy>=1.9               # 精确欧氏距离变换（边界带、HD95；缺失时回退纯 torch 倒角距离）
+matplotlib>=3.5          # 论文图表（Fig.1-6）与公式渲染
+Pillow>=9.0              # 图像 IO 与公式位图处理
+thop                     # FLOPs 精确统计；缺失时为近似估计
+tqdm

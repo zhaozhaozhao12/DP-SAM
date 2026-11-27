@@ -1,0 +1,14 @@
+python 3.10.19
+torch          OK
+numpy          OK
+scipy          OK
+PIL            OK
+thop           OK
+cv2            OK
+skimage        MISSING
+matplotlib     OK
+tqdm           OK
+cuda True
+gpu NVIDIA GeForce RTX 4070 Laptop GPU
+vram_GB 8.59
+torch 2.5.1+cu121
